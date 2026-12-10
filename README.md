@@ -22,4 +22,4 @@ Python · TensorFlow / Keras · PyTorch · OpenCV · FastAPI · React / TypeScri
 
 **Elsewhere**
 
-[Website](https://khaledelsharkawy-ai.github.io/) · [LinkedIn](https://www.linkedin.com/in/khaled-elsharkawy-51115433b/) · khaledelsharkawy.drive@gmail.com
+[Website](https://khaledelsharkawy-ai.github.io/) · [LinkedIn](https://www.linkedin.com/in/khaled-elsharkawy-ai/) · khaledelsharkawy.drive@gmail.com
