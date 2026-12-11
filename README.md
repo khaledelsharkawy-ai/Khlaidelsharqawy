@@ -1,4 +1,6 @@
-# Khaled Elsharkawy
+# Khaled Elsharkawy · Dr Zynx
+
+خالد الشرقاوي · AI engineer and computer vision developer, also known as **Dr Zynx**.
 
 Fifth-year AI engineering student at New Ismailia National University, building computer vision and healthcare systems.
 
